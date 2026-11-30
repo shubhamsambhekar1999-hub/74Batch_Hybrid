@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","19161","TC02_addemployee","chromium","2026-11-14","passed","2026-11-14","","TC02_addemployee.spec.ts","",""
+"","13206","TC03_deleteemp","chromium","2026-11-14","passed","2026-11-14","","TC03_deleteemp.spec.ts","",""
+"","8450","TC01_login-logout","chromium","2026-11-14","passed","2026-11-14","","TC01_login_logout.spec.ts","",""
